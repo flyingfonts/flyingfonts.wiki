@@ -5,6 +5,5 @@
 * [가이드와 프로세스](https://github.com/flyingfonts/flyingfonts/wiki/가이드와-프로세스)
 * [코딩](https://github.com/flyingfonts/flyingfonts/wiki/코딩)
 * [테스팅](https://github.com/flyingfonts/flyingfonts/wiki/테스팅)
-* [인프라](https://github.com/flyingfonts/flyingfonts/wiki/인프라)
 * [엔지니어](https://github.com/flyingfonts/flyingfonts/wiki/엔지니어)
 * [기타 자료](https://github.com/flyingfonts/flyingfonts/wiki/기타-자료) 
